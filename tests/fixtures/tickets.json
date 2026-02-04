@@ -1,0 +1,10 @@
+[
+  {
+    "id": "ticket_001",
+    "properties": {
+      "hs_pipeline": "default",
+      "hs_pipeline_stage": "stage_1",
+      "subject": "Member Rep Change"
+    }
+  }
+]

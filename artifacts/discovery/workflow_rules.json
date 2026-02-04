@@ -1,0 +1,7 @@
+{
+  "required_fields_by_intent": {
+    "member_rep_change": ["station_code", "billing_id", "new_rep_email"]
+  },
+  "dedupe_keys": ["station_code", "billing_id"],
+  "followup_schedule_days": [3, 7, 14]
+}

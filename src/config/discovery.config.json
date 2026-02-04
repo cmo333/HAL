@@ -1,0 +1,23 @@
+{
+  "stationCodeObjectNameHints": [
+    "station code",
+    "station codes",
+    "station_code",
+    "stationcode"
+  ],
+  "ticketPipelineLabelHint": null,
+  "stageLabelMap": {
+    "waiting_on_member": ["Waiting on Member", "Waiting On Member"],
+    "in_progress": ["In Progress", "In progress"],
+    "completed": ["Completed", "Closed", "Resolved"],
+    "blocked": ["Blocked", "On Hold"]
+  },
+  "sampleDays": 90,
+  "sampleTicketLimit": 50,
+  "sampleStationCodeLimit": 25,
+  "requiredFieldsByIntent": {
+    "member_rep_change": ["station_code", "billing_id", "new_rep_email"]
+  },
+  "dedupeKeys": ["station_code", "billing_id"],
+  "followupScheduleDays": [3, 7, 14]
+}

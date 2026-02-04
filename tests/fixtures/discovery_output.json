@@ -1,0 +1,18 @@
+{
+  "discovery_run_id": "disc_2026_02_04",
+  "station_code_object_type": "2-123456",
+  "member_rep_label_id": 987,
+  "ticket_pipeline_id": "default",
+  "stage_ids": {
+    "waiting_on_member": "stage_2",
+    "in_progress": "stage_3",
+    "completed": "stage_4",
+    "blocked": "stage_5"
+  },
+  "required_fields_by_intent": {
+    "member_rep_change": ["station_code", "billing_id", "new_rep_email"]
+  },
+  "dedupe_keys": ["station_code", "billing_id"],
+  "followup_schedule_days": [3, 7, 14],
+  "production_ready": true
+}

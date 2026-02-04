@@ -1,0 +1,17 @@
+{
+  "schemas": {
+    "results": [
+      {
+        "name": "Station Codes",
+        "objectTypeId": "2-123456",
+        "labels": { "singular": "Station Code", "plural": "Station Codes" }
+      }
+    ]
+  },
+  "properties": {
+    "results": [
+      { "name": "station_code" },
+      { "name": "billing_id" }
+    ]
+  }
+}

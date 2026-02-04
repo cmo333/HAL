@@ -1,0 +1,18 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HAL Workflow Rules",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["required_fields_by_intent", "dedupe_keys", "followup_schedule_days"],
+  "properties": {
+    "required_fields_by_intent": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": { "type": "string" }
+      }
+    },
+    "dedupe_keys": { "type": "array", "items": { "type": "string" } },
+    "followup_schedule_days": { "type": "array", "items": { "type": "integer" } }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HAL Discovery Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "discovery_run_id",
+    "station_code_object_type",
+    "member_rep_label_id",
+    "ticket_pipeline_id",
+    "stage_ids",
+    "required_fields_by_intent",
+    "dedupe_keys",
+    "followup_schedule_days",
+    "production_ready"
+  ],
+  "properties": {
+    "discovery_run_id": { "type": "string" },
+    "station_code_object_type": { "type": "string" },
+    "member_rep_label_id": { "type": "integer", "minimum": 0 },
+    "ticket_pipeline_id": { "type": "string" },
+    "stage_ids": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["waiting_on_member", "in_progress", "completed", "blocked"],
+      "properties": {
+        "waiting_on_member": { "type": "string" },
+        "in_progress": { "type": "string" },
+        "completed": { "type": "string" },
+        "blocked": { "type": "string" }
+      }
+    },
+    "required_fields_by_intent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["member_rep_change"],
+      "properties": {
+        "member_rep_change": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "dedupe_keys": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "followup_schedule_days": {
+      "type": "array",
+      "items": { "type": "integer" }
+    },
+    "production_ready": { "type": "boolean" }
+  }
+}

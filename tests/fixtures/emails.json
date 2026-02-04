@@ -1,0 +1,8 @@
+[
+  {
+    "id": "email_001",
+    "subject": "Member Rep Change Request",
+    "from": "ops@example.com",
+    "body": "Please change the member rep for station code SC-101 to new.rep@example.com. Billing ID 778899."
+  }
+]
