@@ -35,6 +35,7 @@ npm run validate:artifacts
 - `npm run discovery` – Run bounded HubSpot discovery and write artifacts to `artifacts/discovery/`.
 - `npm run validate:artifacts` – Validate discovery artifacts against JSON schema.
 - `npm run hal -- --input <path>` – Reserved for HAL Runner (Phase 2). Currently exits with a clear message.
+- `scripts/auto-commit-push.sh` – Run tests and auto-commit/push (hybrid automation).
 
 ## Safety Guarantees
 
@@ -60,3 +61,9 @@ Discovery writes:
 - This repo uses Node 18+ (for built-in `fetch`).
 - Scopes are documented in `src/config/scopes.md`.
 - Run artifacts are not committed by default (see `.gitignore`).
+
+## Process Docs
+
+- `docs/WORKFLOW.md` – Daily development and git workflow.
+- `docs/ARCHITECTURE.md` – System overview and safety guarantees.
+- `docs/ADRs/0001-tech-stack.md` – Key decisions.
